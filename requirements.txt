@@ -1,0 +1,4 @@
+ccxt
+Flask
+gunicorn
+python-dotenv
